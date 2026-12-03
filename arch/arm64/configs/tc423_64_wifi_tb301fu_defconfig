@@ -172,6 +172,10 @@ CONFIG_MTK_CCCI_DEVICES=y
 CONFIG_MTK_BTIF=y
 CONFIG_MTK_COMBO=y
 CONFIG_MTK_COMBO_CHIP_CONSYS_6765=y
+# TB301FU: BT chardev (/dev/stpbt) init is compiled only under this guard
+# when connectivity drivers are built into the kernel (WLAN_DRV_BUILD_IN=y);
+# stock used bt_drv .ko whose module_init created the node instead.
+CONFIG_MTK_COMBO_BT=y
 CONFIG_MTK_COMBO_GPS=y
 CONFIG_MTK_DHCPV6C_WIFI=y
 CONFIG_MTK_GPS_SUPPORT=y
